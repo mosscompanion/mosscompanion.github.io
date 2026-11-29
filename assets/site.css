@@ -196,3 +196,9 @@ p { margin: 0 0 1rem; }
 /* Match the rounded Android launcher mask and adaptive icon crop. */
 .app-launcher-icon { display: inline-flex; overflow: hidden; border-radius: 30%; }
 .app-launcher-icon img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; transform: scale(1.25); }
+
+.app-badge { display: inline-flex; flex: 0 0 auto; align-items: center; max-width: 100%; min-height: 48px; border-radius: 6px; }
+.app-badge img { display: block; width: auto; height: 48px; object-fit: contain; }
+.app-badge:hover { opacity: .8; }
+.app-badge:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 4px; }
+.card-actions:has(.app-badge), .button-row:has(.app-badge) { align-items: center; }
